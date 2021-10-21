@@ -1,4 +1,4 @@
-There is a lot of discussion over whether Angular JS or React JS is the better choice for front-end development. Both of these technologies are cutting-edge and widely used across the globe. Both frameworks are user-friendly and one-of-a-kind. Angular JS embeds javascript in HTML and uses real-time DOM rendering, whereas React JS embeds HTML in javascript and uses virtual DOM rendering.
+There is a lot of discussion over whether [Angular Js](https://en.wikipedia.org/wiki/AngularJS) or React JS is the better choice for front-end development. Both of these technologies are cutting-edge and widely used across the globe. Both frameworks are user-friendly and one-of-a-kind. Angular JS embeds javascript in HTML and uses real-time DOM rendering, whereas React JS embeds HTML in javascript and uses virtual DOM rendering.
 
 The [react js front end development](https://www.cronj.com/react/react-frontend-development) is an open-source library built by Facebook. React, while being similar to traditional MVC frameworks in every aspect, does provide more features to create front-end web applications compared to other frameworks.
 
